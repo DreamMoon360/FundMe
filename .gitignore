@@ -1,0 +1,37 @@
+# Compiler files
+cache/
+out/
+
+# Commonly ignored directories
+.logs/
+.ignore/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+.env.*
+!.env.example
+
+.DS_Store
+
+zkout/
+
+Thumbs.db
+desktop.ini
+
+# Foundry cache/lib artifacts some setups also generate
+lcov.info
+
+# Editor/IDE folders, if you ever use these
+.vscode/
+.idea/
+
+# Node, if you ever add JS tooling (e.g. a frontend) alongside this
+node_modules/
